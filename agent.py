@@ -10,8 +10,8 @@ Author: Kaushal Raj
 import re
 from enum import Enum, auto
 from typing import Optional
-from tools.api_client import lookup_account, process_payment
-from tools.validators import (
+from api_client import lookup_account, process_payment
+from validators import (
     validate_card_number,
     validate_cvv,
     validate_expiry,
